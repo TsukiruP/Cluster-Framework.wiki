@@ -25,4 +25,27 @@ This controller manages audio across the framework. Upon creation, it loads in s
 
 It also has a list of currently playing SFX, `sfx_list`. Sounds are automatically added to the list by calling `audio_play_sfx` or `audio_loop_sfx`, and are removed by the controller checking `sound_isplaying`. This is used to pause all currently playing SFX and play new sounds afterwards.
 
-As with several other controllers, cleanup is done at End Game.
+At End Game, all audio is stopped and `sfx_list` is cleaned up.
+
+## ctrl_input
+This controller manages all aspects of user input. This includes keyboard input, gamepad input, and input queues used by the CPU player.
+
+Much of the code is focused on gamepads, whether its making various layouts more uniform or make reading their inputs akin to Game Maker's keyboard support.
+
+Within it's Create Event is Button Initialization, which maps the button IDs of XInput, DInput, and a Nintendo Pro Controller to layout arrays. The config file is actually storing the `PAD_*` macros rather than the exact button IDs so that they work across gamepads.
+
+Every Step, there's a lot of code to properly read the D-Pad, triggers, and analog stick of each gamepad before updating the `input_user` array.
+
+At Room End, everything related to input queues is cleaned up.
+
+At Game End, `gamepad_list` is cleared. This is separate from the `gamepad_list` in `ctrl_config`.
+
+## ctrl_text
+This controller manages all aspects of text. It initializes fonts used across the framework and the entire text box system.
+
+Text is added via `text_set_body` or `text_set_object`.
+
+At Game End, all fonts are released.
+
+## ctrl_animation
+This isn't used. Ignore it alongside all of its scripts: `animation_get`, `animation_set`, `animation_init_sonic`, `animation_init_miles`, and `animation_init_classic`.
