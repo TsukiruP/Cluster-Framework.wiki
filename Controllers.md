@@ -48,9 +48,28 @@ Text is added via `text_set_body` or `text_set_object`.
 At Game End, all fonts are released.
 
 ## ctrl_animation
-This isn't used. Ignore it alongside all of its scripts:
+This controller is depreciated. Ignore it alongside all of its scripts:
 * `animation_get`
 * `animation_set`
 * `animation_init_sonic`
 * `animation_init_miles`
 * `animation_init_classic`
+
+## ctrl_debug
+This controller manages debug inputs and displays. Draws hitboxes for the player and props, player information, and enemy paths.
+
+Debug mode controls:
+* `INP_ALT` + `INP_SELECT` - Toggle debug mode
+* F1 - Toggle player information
+* F2 - Toggle `room_speed` between 60fps and 30fps
+* F5 - Write save data (only if `save_index` is not -1)
+* F6 - Read save data (defaults to slot 0)
+* Page Up - Decrease `info_index`
+* Page Down - Increase `info_index`
+* Numberpad 2 - Sets player `gravity_direction` to 0
+* Numberpad 4 - Sets player `gravity_direction` to 270
+* Numberpad 6 - Sets player `gravity_direction` to 90
+* Numberpad 8 - Sets player `gravity_direction` to 180
+* 1 - Toggle shields
+* 2 - Toggle invincibility
+* 3 - Toggle speed shoes
