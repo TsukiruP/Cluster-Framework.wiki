@@ -48,4 +48,9 @@ Text is added via `text_set_body` or `text_set_object`.
 At Game End, all fonts are released.
 
 ## ctrl_animation
-This isn't used. Ignore it alongside all of its scripts: `animation_get`, `animation_set`, `animation_init_sonic`, `animation_init_miles`, and `animation_init_classic`.
+This isn't used. Ignore it alongside all of its scripts:
+* `animation_get`
+* `animation_set`
+* `animation_init_sonic`
+* `animation_init_miles`
+* `animation_init_classic`
