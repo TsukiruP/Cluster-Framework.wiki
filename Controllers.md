@@ -1,4 +1,4 @@
-Controllers, not to be confused with gamepads, are objects in the Cluster Framework that compartmentalize the framework's functions. Most of them are persistent and created at game start, but a few are created on the spot or localized entirely for Stages.
+Controllers, not to be confused with gamepads, are objects in the Cluster Framework that compartmentalize the framework's functions. Most of them are persistent and created at game start, but a few are created on the spot or localized entirely for stages.
 
 ## ctrl_game
 This controller deals with the more general systems of the framework, such as `game_debug`, `game_time`, and `game_speed`. It's also responsible for storing checkpoint and room data, as well as creating other controllers.
@@ -73,3 +73,29 @@ Debug mode controls:
 * 1 - Toggle shields
 * 2 - Toggle invincibility
 * 3 - Toggle speed shoes
+
+## ctrl_transition
+This controller is a special case as it's created when needed, rather than being a persistent object. It manages transitioning between rooms and creating the needed objects at room start.
+
+There are 4 types of transitions: Fade, Menu, Title Card, and Retry. All of them are broken down into states, though some of them overlap like in their usage of `curtain_y`.
+
+## ctrl_fade
+Like `ctrl_transition`, this controller is created when needed. It's a simple fade object used across the framework.
+
+# Stage Controllers
+As the name implies, stage controllers are all within the scope of playable stages. As such, they are only ever created by `obj_player_spawn` or `ctrl_stage`.
+
+## ctrl_stage
+This controller manages the general aspects of gameplay, such as pausing, culling objects, and keeping track of players, rings, score, and time.
+
+Every Step End, children of `par_culled` are deactivated before activating a region around the camera. If an `obj_player` is not in view, it also activates a region around itself.
+
+At Game End, `player_list` is cleaned up.
+
+## ctrl_camera
+This controller manages the camera in gameplay. Upon creation, it focuses on the first player object.
+
+## ctrl_hud
+This controller manages drawing the HUD. This includes the item icons shown after receiving an item and the status element on the top right of the screen. Has support for `spr_hud_boss` that's not ever used.
+
+At Room End, this controller is destroyed which then cleans up `item_grid`.
