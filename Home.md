@@ -19,12 +19,12 @@ This wiki will assume you know the basics of Game Maker and Game maker 8.2, such
 * Rails
 * Trick actions
 
+[Monolith](https://github.com/monolith4007)
+* Sonic Studio Engine collision port
+
 [VectorSatyr](https://github.com/VectorSatyr)
 * States machine
 * Animation sequences
-
-[Monolith](https://github.com/monolith4007)
-* Sonic Studio Engine collision port
 
 The Valeev
 * Springs
