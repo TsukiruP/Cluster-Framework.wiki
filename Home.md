@@ -152,7 +152,7 @@ MainMemory
 * [SADXsndSharp](https://info.sonicretro.org/SADXsndSharp)
 
 RPatry
-* Raphaël Patry / Velocitas · GitLab
+* [Velocitas](https://gitlab.com/RPatry/Velocitas)
 
 [Marathon](https://github.com/hyperbx/Marathon)
 
