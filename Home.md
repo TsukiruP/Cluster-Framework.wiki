@@ -142,7 +142,7 @@ Random Talking Bush
 Chaofanatic
 * Sonic Generations
 
-# Tools
+## Tools
 renex, Floogle
 * Game Maker 8.2
 
