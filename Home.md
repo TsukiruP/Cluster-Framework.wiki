@@ -1,6 +1,6 @@
 Welcome to the Cluster-Framework wiki!
 
-This wiki will assume you know the basics of Game Maker and Game maker 8.2, such as the [event order](https://github.com/GM82Project/gm82help/blob/main/docs/Game%20Maker%208.2%20Event%20Order.txt).
+This wiki will assume you know the basics of Game Maker and Game maker 8.2. See [gm82help](https://github.com/GM82Project/gm82help) for more. It will also be fairly crude and informal, as there is only one person working on this project full-time. Usefulness will vary.
 
 # Detailed Credits
 ## Programming
