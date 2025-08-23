@@ -6,13 +6,13 @@ This wiki only cover information pertaining to the Cluster Framework, and thus a
 [GMEdit](https://yellowafterlife.itch.io/gmedit) is a code editor that serves as an alternative for Game Maker's builtin editor. It's recommended for the numerous quality of life it provides, especially in the case of Game Maker 8.2. This includes JSDoc tags, named arguments, and more. Due to GMEdit's [limited](https://github.com/YellowAfterlife/GMEdit/wiki/GMEdit-and-GM8.x#ds-accessors) support, you should still keep GM8.2's IDE open on the side. More information about GMEdit can be found [here](https://github.com/YellowAfterlife/GMEdit/wiki).
 
 At the time of writing, GMEdit's latest release does not support GM8.2 out of the box. To rectify this:
-1. Download and extract GMEdit.
-2. Download [this archive](https://cdn.discordapp.com/attachments/838949249025703949/1341037812807499786/GMEdit-AppOnly.zip?ex=68a1d849&is=68a086c9&hm=a8ece9d338995a432a5ec111e853ad23b827c7c4cf5cce1eb95f0a50a6e04aa5&).
-3. Extract the archive over your download of GMEdit.
-4. Open GMEdit.
-5. Click on the menu button next to "Recent projects".
-6. Click open.
-7. Set the file type to "All files", and then click on your .gm82 file.
+1. Download and extract GMEdit
+2. Download [this archive](https://cdn.discordapp.com/attachments/838949249025703949/1341037812807499786/GMEdit-AppOnly.zip?ex=68a1d849&is=68a086c9&hm=a8ece9d338995a432a5ec111e853ad23b827c7c4cf5cce1eb95f0a50a6e04aa5&)
+3. Extract the archive over your download of GMEdit
+4. Open GMEdit
+5. Click on the menu button next to "Recent projects"
+6. Click open
+7. Set the file type to "All files", and then click on your .gm82 file
 <img width="250" height="45" alt="image" src="https://github.com/user-attachments/assets/9916c7b4-3f4f-4141-9710-7d0cc8588b3a" />
 
 # Detailed Credits
