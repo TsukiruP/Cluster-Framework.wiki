@@ -17,21 +17,6 @@ At the time of writing, GMEdit's latest release does not support GM8.2 out of th
 
 # Detailed Credits
 ## Programming
-[Sonic Mania Decompilation](https://github.com/RSDKModding/Sonic-Mania-Decompilation)
-* CPU controls
-* Fly carry
-
-[Sonic Advance 2 Decompilation](https://github.com/SAT-R/sa2)
-* Run animation formula
-* Skid attack
-* Trick actions
-
-[CBTBSD](https://github.com/tariq-nasheed)
-* Buzzer
-* Boost Mode
-* Rails
-* Trick actions
-
 [Monolith](https://github.com/monolith4007)
 * Sonic Studio Engine collision port
 
@@ -44,6 +29,12 @@ The Valeev
 * Dash panels
 * Dash Rings
 * Trails
+
+[CBTBSD](https://github.com/tariq-nasheed)
+* Buzzer
+* Boost Mode
+* Rails
+* Trick actions
 
 [renex, square](https://github.com/omicronrex/renex2-engine)
 * File save & load
@@ -63,6 +54,15 @@ u/disembodieddave
 
 Damizean, Tpot
 * [3D Parallax Examples](https://sonicfangameshq.com/forums/showcase/3d-parallax-examples.26/)
+
+[Sonic Mania Decompilation](https://github.com/RSDKModding/Sonic-Mania-Decompilation)
+* CPU controls
+* Fly carry
+
+[Sonic Advance 2 Decompilation](https://github.com/SAT-R/sa2)
+* Run animation formula
+* Skid attack
+* Trick actions
 
 ## Sprite Rips
 QuadFactor
