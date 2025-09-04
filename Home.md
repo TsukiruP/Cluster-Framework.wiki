@@ -20,6 +20,9 @@ At the time of writing, GMEdit's latest release does not support GM8.2 out of th
 [Monolith](https://github.com/monolith4007)
 * Sonic Studio Engine collision port
 
+A.NB
+* Harinezumi Framework
+
 [VectorSatyr](https://github.com/VectorSatyr)
 * States machine
 * Animation sequences
