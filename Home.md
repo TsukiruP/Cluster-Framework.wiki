@@ -142,6 +142,9 @@ Tsukiru
 PkR
 * [Sonic Adventure Sound Overhaul](https://www.moddb.com/mods/sadx-dreamcast-conversion/news/sound-overhaul-3-release)
 
+Wistful Hopes
+* Miles fly & fly drop
+
 Luna-Alex
 * Sonic Advance 2 dash panel
 
