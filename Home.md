@@ -1,7 +1,5 @@
 Welcome to the Cluster Framework wiki!
 
-This wiki is still in progress and will be updated later detailing how the framework functions.
-
 # GMEdit
 [GMEdit](https://yellowafterlife.itch.io/gmedit) is a code editor that serves as an alternative for Game Maker's builtin editor. It's recommended for the numerous quality of life it provides, especially in the case of Game Maker 8.2. This includes JSDoc tags, named arguments, and more. Due to GMEdit's [limited](https://github.com/YellowAfterlife/GMEdit/wiki/GMEdit-and-GM8.x#ds-accessors) support, you should still keep GM8.2's IDE open on the side. More information about GMEdit can be found [here](https://github.com/YellowAfterlife/GMEdit/wiki).
 
