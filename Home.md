@@ -1,6 +1,7 @@
 Welcome to the Cluster Framework wiki!
 
 # GMEdit
+
 [GMEdit](https://yellowafterlife.itch.io/gmedit) is a code editor that serves as an alternative for Game Maker's builtin editor. It's recommended for the numerous quality of life it provides, especially in the case of Game Maker 8.2. This includes JSDoc tags, named arguments, and more. Due to GMEdit's [limited](https://github.com/YellowAfterlife/GMEdit/wiki/GMEdit-and-GM8.x#ds-accessors) support, you should still keep GM8.2's IDE open on the side. More information about GMEdit can be found [here](https://github.com/YellowAfterlife/GMEdit/wiki).
 
 At the time of writing, GMEdit's latest release does not support GM8.2 out of the box. To rectify this:
@@ -14,7 +15,9 @@ At the time of writing, GMEdit's latest release does not support GM8.2 out of th
 <img width="250" height="45" alt="image" src="https://github.com/user-attachments/assets/9916c7b4-3f4f-4141-9710-7d0cc8588b3a" />
 
 # Detailed Credits
+
 ## Programming
+
 [VectorSatyr](https://github.com/VectorSatyr)
 * Basic Sonic Engine
 * Sonic Studio Engine
@@ -67,6 +70,7 @@ Damizean, Tpot
 * Trick actions
 
 ## Sprite Rips
+
 QuadFactor
 * [Sonic Battle - Sonic](https://www.spriters-resource.com/game_boy_advance/sonicbattle/sheet/10039/)
 * [Sonic Battle - Tails](https://www.spriters-resource.com/game_boy_advance/sonicbattle/sheet/10040/)
@@ -88,6 +92,7 @@ Paraemon
 * [Sonic the Hedgehog 3 - Title Screen & Logo](https://www.spriters-resource.com/sega_genesis_32x/sonicth3/sheet/70847/)
 
 ## Custom + Edited Sprites
+
 Tsukiru
 * Sonic Generations-esque font for title cards
 * Expanded HomingMissile333 font
@@ -132,6 +137,7 @@ Vebills
 * [Sonic Adventure Hint Box Sprites](https://www.deviantart.com/vebills/art/Sonic-Adventure-Hint-Box-Sprites-569984788)
 
 ## Sound Rips
+
 Tsukiru
 * Sonic Heroes
 * Sonic the Hedgehog (2006)
@@ -162,6 +168,7 @@ Chaofanatic
 * Sonic Generations
 
 ## Tools
+
 renex, Floogle
 * Game Maker 8.2
 
@@ -183,6 +190,7 @@ Gota7
 Vectorpea
 
 ## Text
+
 Sonic Time Twisted
 * Epilepsy warning
 
